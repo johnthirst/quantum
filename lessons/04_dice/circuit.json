@@ -1,0 +1,24 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Dice: three coin flips",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 3,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 2
+      }
+    ]
+  }
+}

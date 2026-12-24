@@ -1,0 +1,22 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Variational try 2: theta = pi (optimum)",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "ry",
+        "target": 0,
+        "rotation": 3.141592653589793
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 1
+      }
+    ]
+  }
+}

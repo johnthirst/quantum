@@ -1,0 +1,22 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Variational: theta = 1.0",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "ry",
+        "target": 0,
+        "rotation": 1.0
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 1
+      }
+    ]
+  }
+}

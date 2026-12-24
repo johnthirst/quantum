@@ -1,0 +1,70 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Grover try 1: search for 01",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "x",
+        "target": 1
+      },
+      {
+        "gate": "z",
+        "target": 1,
+        "control": 0
+      },
+      {
+        "gate": "x",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "x",
+        "target": 0
+      },
+      {
+        "gate": "x",
+        "target": 1
+      },
+      {
+        "gate": "z",
+        "target": 1,
+        "control": 0
+      },
+      {
+        "gate": "x",
+        "target": 0
+      },
+      {
+        "gate": "x",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      }
+    ]
+  }
+}

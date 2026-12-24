@@ -1,0 +1,68 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "QFT of |001>",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 3,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "x",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 2
+      },
+      {
+        "gate": "rz",
+        "target": 1,
+        "rotation": 0.7853981633974483
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "control": 1,
+        "rotation": 1.5707963267948966
+      },
+      {
+        "gate": "rz",
+        "target": 0,
+        "rotation": 0.39269908169872414
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "control": 0,
+        "rotation": 0.7853981633974483
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "rz",
+        "target": 0,
+        "rotation": 0.7853981633974483
+      },
+      {
+        "gate": "rz",
+        "target": 1,
+        "control": 0,
+        "rotation": 1.5707963267948966
+      },
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "swap",
+        "targets": [
+          0,
+          2
+        ]
+      }
+    ]
+  }
+}

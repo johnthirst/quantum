@@ -1,0 +1,24 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "NOT twice try 2: flip qubit 0 twice and qubit 1 once",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "x",
+        "target": 0
+      },
+      {
+        "gate": "x",
+        "target": 0
+      },
+      {
+        "gate": "x",
+        "target": 1
+      }
+    ]
+  }
+}

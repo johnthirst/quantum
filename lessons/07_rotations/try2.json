@@ -1,0 +1,17 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Rotations try 2: ry by pi",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 1,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "ry",
+        "target": 0,
+        "rotation": 3.141592653589793
+      }
+    ]
+  }
+}

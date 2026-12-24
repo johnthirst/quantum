@@ -1,0 +1,23 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Native gates: Bell state with one MS gate",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "native",
+    "circuit": [
+      {
+        "gate": "ms",
+        "targets": [
+          0,
+          1
+        ],
+        "phases": [
+          0,
+          0
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "NOT twice",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 1,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "x",
+        "target": 0
+      },
+      {
+        "gate": "x",
+        "target": 0
+      }
+    ]
+  }
+}

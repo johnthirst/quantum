@@ -1,0 +1,20 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Dice try 1: two qubits",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      }
+    ]
+  }
+}

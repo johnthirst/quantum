@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quantum Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Quantum Lab</h1>
+    <span class="tag">A state-vector and density-matrix simulator in C, running in your browser as WebAssembly</span>
+    <a class="back" href="about.html">About</a>
+  </header>
+  <div class="layout">
+    <nav id="lessons" aria-label="Lessons"></nav>
+    <main>
+      <article id="lesson"><p class="muted">Loading…</p></article>
+    </main>
+    <section id="bench" aria-label="Circuit bench">
+      <div id="circuits" class="chips"></div>
+      <div class="mode-toggle" role="group" aria-label="Circuit language">
+        <label><input type="checkbox" id="modeTraditional" checked>
+          Traditional (IonQ JSON)</label>
+        <label><input type="checkbox" id="modeDaitai">
+          daitai-lang (provisional)</label>
+      </div>
+      <p class="mode-note">daitai-lang mode is a provisional subset of
+        the specification at
+        <a href="https://daitai.org/docs/lang/specification">daitai.org</a>
+        — not the official implementation.</p>
+      <div id="diagram" class="diagram" aria-label="Circuit diagram"></div>
+      <div id="diagramNote" class="diagram-note" aria-live="polite"></div>
+      <div class="step-controls" aria-label="Step through the circuit">
+        <button id="stepPrev" title="One gate back">◀ Step</button>
+        <input type="range" id="stepSlider" min="0" max="0" value="0"
+               aria-label="Gates applied">
+        <button id="stepNext" title="One gate forward">Step ▶</button>
+        <span id="stepLabel" class="muted"></span>
+      </div>
+      <label for="circuit" id="circuitLabel">Circuit (IonQ-style JSON)</label>
+      <textarea id="circuit" spellcheck="false" rows="16"></textarea>
+      <div class="controls">
+        <button id="run" class="primary">Run</button>
+        <label title="Exact amplitudes (pure circuits only; a mixed state has none)"><input type="checkbox" id="showAmps"> amplitudes</label>
+        <button id="perQubit" title="Probability that each qubit reads 1">Per qubit</button>
+        <button id="adjoint" title="Replace the circuit with its inverse (reverse order, invert each gate)">Adjoint</button>
+        <button id="addControl" title="Add a new control qubit controlling every gate (phase-estimation style)">Add control</button>
+        <button id="simplify" title="Peephole cancellation: adjacent inverse pairs cancel, rotations merge">Simplify</button>
+        <button id="bloch" title="Bloch vector per qubit (length shrinks with entanglement)">Bloch</button>
+        <button id="optimize" title="Variational loop: parameter-shift gradient and classical descent on the first rotation angle">Optimize</button>
+        <button id="preview" title="Show the exact IonQ job payload and the local exact probabilities. Submits nothing.">Preview IonQ payload</button>
+        <span class="shots">
+          <label>shots <input id="shots" type="number" min="1" max="1000000" value="1000"></label>
+          <label>seed <input id="seed" type="number" min="0" value="42"></label>
+          <button id="sample">Sample</button>
+        </span>
+      </div>
+      <p class="mode-note">Pure circuits run to 16 qubits. Noise and
+        mid-circuit measurement are lab extensions (IonQ does not
+        accept them) and use a density matrix: 10 qubits at most,
+        and amplitudes are not defined for a mixed state. Classical
+        bits are the double wires under the qubits in the diagram;
+        results group by classical record.</p>
+      <div id="result" aria-live="polite"></div>
+      <div id="previewPanel" aria-live="polite"></div>
+    </section>
+  </div>
+  <footer>&copy; 2026 John Hirst &middot; All rights reserved &middot; <a href="about.html">About</a></footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

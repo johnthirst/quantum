@@ -1,0 +1,46 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Teleportation without Bob's corrections",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 3,
+    "clbits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "ry",
+        "target": 0,
+        "rotation": 1.0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "cnot",
+        "target": 2,
+        "control": 1
+      },
+      {
+        "gate": "cnot",
+        "target": 1,
+        "control": 0
+      },
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "measure",
+        "target": 0,
+        "clbit": 0
+      },
+      {
+        "gate": "measure",
+        "target": 1,
+        "clbit": 1
+      }
+    ]
+  }
+}

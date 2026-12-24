@@ -1,0 +1,24 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Interference try 3: T between the Hadamards",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 1,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "t",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 0
+      }
+    ]
+  }
+}

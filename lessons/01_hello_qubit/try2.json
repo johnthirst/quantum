@@ -1,0 +1,16 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Hello qubit try 2: flip qubit 1",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "x",
+        "target": 1
+      }
+    ]
+  }
+}

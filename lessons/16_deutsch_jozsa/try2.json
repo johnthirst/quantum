@@ -1,0 +1,41 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Deutsch-Jozsa try 2: balanced f = x0",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 3,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "x",
+        "target": 2
+      },
+      {
+        "gate": "h",
+        "target": 2
+      },
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "cnot",
+        "target": 2,
+        "control": 0
+      },
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      }
+    ]
+  }
+}

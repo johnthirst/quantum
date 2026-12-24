@@ -1,0 +1,25 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Bell states try 2: Psi+",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "cnot",
+        "target": 1,
+        "control": 0
+      },
+      {
+        "gate": "x",
+        "target": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Embedding: data (0.5, 1.0)",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "ry",
+        "target": 0,
+        "rotation": 0.5
+      },
+      {
+        "gate": "ry",
+        "target": 1,
+        "rotation": 1.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "QAOA MaxCut triangle: gamma 0.6 beta 1.25",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 3,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 2
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 1
+      },
+      {
+        "gate": "rz",
+        "target": 1,
+        "rotation": 0.6
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 1
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 2
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "rotation": 0.6
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 2
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 2
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "rotation": 0.6
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 2
+      },
+      {
+        "gate": "rx",
+        "target": 0,
+        "rotation": 2.5
+      },
+      {
+        "gate": "rx",
+        "target": 1,
+        "rotation": 2.5
+      },
+      {
+        "gate": "rx",
+        "target": 2,
+        "rotation": 2.5
+      }
+    ]
+  }
+}

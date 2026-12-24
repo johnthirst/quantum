@@ -1,0 +1,16 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Coin flip",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 1,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      }
+    ]
+  }
+}

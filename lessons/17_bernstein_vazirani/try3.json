@@ -1,0 +1,44 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Bernstein-Vazirani try 3: hidden string 000",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 4,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "x",
+        "target": 3
+      },
+      {
+        "gate": "h",
+        "target": 3
+      },
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 2
+      },
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 2
+      }
+    ]
+  }
+}

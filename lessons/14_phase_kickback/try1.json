@@ -1,0 +1,25 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Phase kickback try 1: target is 0",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "z",
+        "target": 1,
+        "control": 0
+      },
+      {
+        "gate": "h",
+        "target": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Hamiltonian try 3: theta = pi/2",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "ry",
+        "target": 0,
+        "rotation": 1.5707963267948966
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 1
+      }
+    ]
+  }
+}

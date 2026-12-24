@@ -1,0 +1,20 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Phase gates try 1: Z on a superposition",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 1,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "z",
+        "target": 0
+      }
+    ]
+  }
+}

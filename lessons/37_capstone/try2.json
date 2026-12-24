@@ -1,0 +1,26 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Capstone H2 VQE: theta pi",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "x",
+        "target": 0
+      },
+      {
+        "gate": "ry",
+        "target": 1,
+        "rotation": 3.141592653589793
+      },
+      {
+        "gate": "cnot",
+        "target": 0,
+        "control": 1
+      }
+    ]
+  }
+}

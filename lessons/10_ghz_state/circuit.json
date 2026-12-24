@@ -1,0 +1,26 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "GHZ state: three qubits",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 3,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "cnot",
+        "target": 1,
+        "control": 0
+      },
+      {
+        "gate": "cnot",
+        "target": 2,
+        "control": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Swap: move a 1 to qubit 1",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "x",
+        "target": 0
+      },
+      {
+        "gate": "swap",
+        "targets": [
+          0,
+          1
+        ]
+      }
+    ]
+  }
+}

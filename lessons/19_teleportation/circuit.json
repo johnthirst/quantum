@@ -1,0 +1,62 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Teleportation: ry(1.0) state to qubit 2 (real measurement)",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 3,
+    "clbits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "ry",
+        "target": 0,
+        "rotation": 1.0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "cnot",
+        "target": 2,
+        "control": 1
+      },
+      {
+        "gate": "cnot",
+        "target": 1,
+        "control": 0
+      },
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "measure",
+        "target": 0,
+        "clbit": 0
+      },
+      {
+        "gate": "measure",
+        "target": 1,
+        "clbit": 1
+      },
+      {
+        "gate": "x",
+        "target": 2,
+        "condition": {
+          "clbit": 1,
+          "value": 1
+        }
+      },
+      {
+        "gate": "z",
+        "target": 2,
+        "condition": {
+          "clbit": 0,
+          "value": 1
+        }
+      }
+    ]
+  }
+}

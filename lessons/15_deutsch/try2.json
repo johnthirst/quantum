@@ -1,0 +1,32 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Deutsch try 2: constant oracle f(x) = 1",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "x",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "x",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 0
+      }
+    ]
+  }
+}

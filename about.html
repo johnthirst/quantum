@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Quantum Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>About Quantum Lab</h1>
+    <span class="tag">A state-vector simulator in C, running in your browser as WebAssembly</span>
+    <a class="back" href="index.html">&larr; Back to the lab</a>
+  </header>
+
+  <div class="about">
+    <section class="panel">
+      <h2>Created by John Hirst</h2>
+      <p>
+        <strong>Quantum Lab</strong> teaches quantum computing by running real circuits. Each of the 25 lessons
+        asks you to <em>predict</em> what a circuit will do, <em>run</em> it, read <em>why</em> it behaves that way,
+        and then <em>try</em> small changes. There is no grading and nothing to install: everything runs in this page.
+      </p>
+      <div class="links">
+        <a class="button primary" href="https://github.com/johnthirst" target="_blank" rel="noopener noreferrer">GitHub (@johnthirst)</a>
+        <a class="button" href="https://www.linkedin.com/in/bbdjohn/" target="_blank" rel="noopener noreferrer">LinkedIn — John Hirst</a>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>The course</h2>
+      <ul>
+        <li><strong>Basics (1–7):</strong> qubits, superposition, measurement, dice, phase, interference, rotations.</li>
+        <li><strong>Several qubits (8–13):</strong> entanglement, Bell and GHZ states, swap and controlled gates, Toffoli, a half adder.</li>
+        <li><strong>First algorithms (14–18):</strong> phase kickback, Deutsch, Deutsch–Jozsa, Bernstein–Vazirani, superdense coding.</li>
+        <li><strong>Protocols (19–20):</strong> teleportation and bit-flip error correction.</li>
+        <li><strong>Bigger algorithms (21–25):</strong> Grover search, the quantum Fourier transform, phase estimation, and Shor factoring 15.</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>How it works</h2>
+      <ul>
+        <li>The simulator is a portable C program that keeps the full <strong>state vector</strong>: 2<sup>n</sup> complex amplitudes for <em>n</em> qubits. Here it is compiled to <strong>WebAssembly</strong>; the same engine also builds as a command-line tool for Windows, Linux and IBM i.</li>
+        <li>Circuits are written in the shape of <strong>IonQ's</strong> JSON circuit format, so the same circuit can later be sent to real quantum hardware.</li>
+        <li>Every lesson circuit's expected results were generated with <strong>Qiskit</strong> and checked against this engine, so the numbers you see are the textbook ones.</li>
+        <li>Qubit 0 is the <strong>rightmost</strong> digit of each bitstring, as in Qiskit.</li>
+        <li><strong>Sample</strong> uses a seeded random generator, so the same seed gives the same counts on every computer.</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Limits</h2>
+      <p>
+        Up to 16 qubits. Measurement happens once, at the end of a circuit. The simulator is ideal: no noise or
+        hardware errors. Each added qubit doubles the memory and time needed, which is exactly why real quantum
+        computers are interesting.
+      </p>
+    </section>
+  </div>
+
+  <footer>&copy; 2026 John Hirst &middot; All rights reserved &middot; <a href="index.html">Back to the lab</a></footer>
+</body>
+</html>

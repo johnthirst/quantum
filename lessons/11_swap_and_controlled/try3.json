@@ -1,0 +1,24 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Swap try 3: swap a biased qubit",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "ry",
+        "target": 0,
+        "rotation": 1.0
+      },
+      {
+        "gate": "swap",
+        "targets": [
+          0,
+          1
+        ]
+      }
+    ]
+  }
+}

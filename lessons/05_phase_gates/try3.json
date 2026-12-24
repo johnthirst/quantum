@@ -1,0 +1,24 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Phase gates try 3: S between Hadamards",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 1,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "s",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 0
+      }
+    ]
+  }
+}

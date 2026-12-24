@@ -1,0 +1,16 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Coin flip try 1: Hadamard on qubit 1",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 1
+      }
+    ]
+  }
+}

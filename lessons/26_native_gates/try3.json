@@ -1,0 +1,17 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Native gates try 3: GPI as a Y gate",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 1,
+    "gateset": "native",
+    "circuit": [
+      {
+        "gate": "gpi",
+        "target": 0,
+        "phase": 0.25
+      }
+    ]
+  }
+}

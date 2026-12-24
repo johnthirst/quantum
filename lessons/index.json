@@ -1,0 +1,385 @@
+[
+  {
+    "dir": "01_hello_qubit",
+    "title": "1. Hello, qubit",
+    "circuits": [
+      "circuit_x.json",
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "02_coin_flip",
+    "title": "2. Coin flip",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "03_not_twice",
+    "title": "3. NOT twice",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "04_dice",
+    "title": "4. Dice",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "05_phase_gates",
+    "title": "5. Phase gates",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "06_interference",
+    "title": "6. Interference",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "07_rotations",
+    "title": "7. Rotations and the Bloch sphere",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "08_entanglement",
+    "title": "8. Entanglement",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "09_bell_states",
+    "title": "9. The four Bell states",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "10_ghz_state",
+    "title": "10. GHZ state",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "11_swap_and_controlled",
+    "title": "11. Swap and controlled gates",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "12_toffoli",
+    "title": "12. Toffoli as a quantum AND",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "13_half_adder",
+    "title": "13. Building a half adder",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "14_phase_kickback",
+    "title": "14. Phase kickback",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "15_deutsch",
+    "title": "15. Deutsch",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "16_deutsch_jozsa",
+    "title": "16. Deutsch-Jozsa",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "17_bernstein_vazirani",
+    "title": "17. Bernstein-Vazirani",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "18_superdense_coding",
+    "title": "18. Superdense coding",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "19_teleportation",
+    "title": "19. Teleportation",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json",
+      "try4.json"
+    ]
+  },
+  {
+    "dir": "20_error_correction",
+    "title": "20. Bit-flip error correction",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json",
+      "try4.json"
+    ]
+  },
+  {
+    "dir": "21_grover_two_qubits",
+    "title": "21. Grover (2 qubits)",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "22_grover_three_qubits",
+    "title": "22. Grover (3 qubits): how many rounds?",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "23_qft",
+    "title": "23. The quantum Fourier transform",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "24_phase_estimation",
+    "title": "24. Phase estimation",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "25_shor_15",
+    "title": "25. Shor factoring 15",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "26_native_gates",
+    "title": "26. Running on real hardware: native gates",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "27_variational",
+    "title": "27. Variational circuits: the classical computer drives",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "28_embedding",
+    "title": "28. Data embedding: classical numbers in, quantum state out",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "29_hamiltonian",
+    "title": "29. Hamiltonians: energy as a sum of Pauli terms",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "30_qaoa",
+    "title": "30. QAOA: optimisation with two dials",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "31_scale",
+    "title": "31. What 26 qubits buys you",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "32_bb84",
+    "title": "32. BB84: eavesdropping leaves fingerprints",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "33_simon",
+    "title": "33. Simon's algorithm: a hidden period",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "34_scheduling",
+    "title": "34. Scheduling: encoding a real problem for QAOA",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "35_noise",
+    "title": "35. Noise: why real hardware is hard",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "36_qec_under_noise",
+    "title": "36. Error correction under noise",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "37_capstone",
+    "title": "37. Capstone: is it quantum-suitable?",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  },
+  {
+    "dir": "38_portfolio",
+    "title": "38. Portfolio: risk, return, and a budget constraint",
+    "circuits": [
+      "circuit.json",
+      "try1.json",
+      "try2.json",
+      "try3.json"
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "BB84: Eve intercept-resend, real measurement",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 3,
+    "clbits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 2
+      },
+      {
+        "gate": "measure",
+        "target": 2,
+        "clbit": 1
+      },
+      {
+        "gate": "h",
+        "target": 0,
+        "condition": {
+          "clbit": 1,
+          "value": 1
+        }
+      },
+      {
+        "gate": "measure",
+        "target": 0,
+        "clbit": 0
+      },
+      {
+        "gate": "h",
+        "target": 0,
+        "condition": {
+          "clbit": 1,
+          "value": 1
+        }
+      },
+      {
+        "gate": "h",
+        "target": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Portfolio QAOA: penalty 4, risk weight 1, two layers",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 4,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 2
+      },
+      {
+        "gate": "h",
+        "target": 3
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 1
+      },
+      {
+        "gate": "rz",
+        "target": 1,
+        "rotation": 10.78
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 1
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 2
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "rotation": 6.16
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 2
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 3
+      },
+      {
+        "gate": "rz",
+        "target": 3,
+        "rotation": 6.16
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 3
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 2
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "rotation": 6.16
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 2
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 3
+      },
+      {
+        "gate": "rz",
+        "target": 3,
+        "rotation": 6.16
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 3
+      },
+      {
+        "gate": "cnot",
+        "control": 2,
+        "target": 3
+      },
+      {
+        "gate": "rz",
+        "target": 3,
+        "rotation": 6.16
+      },
+      {
+        "gate": "cnot",
+        "control": 2,
+        "target": 3
+      },
+      {
+        "gate": "rz",
+        "target": 0,
+        "rotation": 1.54
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "rotation": 4.62
+      },
+      {
+        "gate": "rz",
+        "target": 3,
+        "rotation": 3.08
+      },
+      {
+        "gate": "rx",
+        "target": 0,
+        "rotation": 0.92
+      },
+      {
+        "gate": "rx",
+        "target": 1,
+        "rotation": 0.92
+      },
+      {
+        "gate": "rx",
+        "target": 2,
+        "rotation": 0.92
+      },
+      {
+        "gate": "rx",
+        "target": 3,
+        "rotation": 0.92
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 1
+      },
+      {
+        "gate": "rz",
+        "target": 1,
+        "rotation": 16.31
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 1
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 2
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "rotation": 9.32
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 2
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 3
+      },
+      {
+        "gate": "rz",
+        "target": 3,
+        "rotation": 9.32
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 3
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 2
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "rotation": 9.32
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 2
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 3
+      },
+      {
+        "gate": "rz",
+        "target": 3,
+        "rotation": 9.32
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 3
+      },
+      {
+        "gate": "cnot",
+        "control": 2,
+        "target": 3
+      },
+      {
+        "gate": "rz",
+        "target": 3,
+        "rotation": 9.32
+      },
+      {
+        "gate": "cnot",
+        "control": 2,
+        "target": 3
+      },
+      {
+        "gate": "rz",
+        "target": 0,
+        "rotation": 2.33
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "rotation": 6.99
+      },
+      {
+        "gate": "rz",
+        "target": 3,
+        "rotation": 4.66
+      },
+      {
+        "gate": "rx",
+        "target": 0,
+        "rotation": 5.28
+      },
+      {
+        "gate": "rx",
+        "target": 1,
+        "rotation": 5.28
+      },
+      {
+        "gate": "rx",
+        "target": 2,
+        "rotation": 5.28
+      },
+      {
+        "gate": "rx",
+        "target": 3,
+        "rotation": 5.28
+      }
+    ]
+  }
+}

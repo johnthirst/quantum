@@ -1,0 +1,17 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Native gates try 1: coin flip with GPI2",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 1,
+    "gateset": "native",
+    "circuit": [
+      {
+        "gate": "gpi2",
+        "target": 0,
+        "phase": 0.25
+      }
+    ]
+  }
+}

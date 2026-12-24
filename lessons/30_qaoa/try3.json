@@ -1,0 +1,84 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "QAOA try 3: gamma 1.0 beta 0.5",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 3,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 2
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 1
+      },
+      {
+        "gate": "rz",
+        "target": 1,
+        "rotation": 1.0
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 1
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 2
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "rotation": 1.0
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 2
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 2
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "rotation": 1.0
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 2
+      },
+      {
+        "gate": "rx",
+        "target": 0,
+        "rotation": 1.0
+      },
+      {
+        "gate": "rx",
+        "target": 1,
+        "rotation": 1.0
+      },
+      {
+        "gate": "rx",
+        "target": 2,
+        "rotation": 1.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Toffoli try 1: one control set",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 3,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "x",
+        "target": 0
+      },
+      {
+        "gate": "x",
+        "target": 2,
+        "controls": [
+          0,
+          1
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Noise: GHZ-2, same noise",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "noise": {
+      "depolarizing_1q": 0.01,
+      "depolarizing_2q": 0.02
+    },
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "cnot",
+        "target": 1,
+        "control": 0
+      }
+    ]
+  }
+}

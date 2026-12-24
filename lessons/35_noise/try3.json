@@ -1,0 +1,34 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Noise: GHZ-4, readout error only",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 4,
+    "gateset": "qis",
+    "noise": {
+      "readout_error": 0.05
+    },
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "cnot",
+        "target": 1,
+        "control": 0
+      },
+      {
+        "gate": "cnot",
+        "target": 2,
+        "control": 1
+      },
+      {
+        "gate": "cnot",
+        "target": 3,
+        "control": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Scheduling QAOA: lambda 4, gamma 1.34, beta 2.51",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 3,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 2
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 1
+      },
+      {
+        "gate": "rz",
+        "target": 1,
+        "rotation": 5.36
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 1
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 2
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "rotation": 2.68
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 2
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 2
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "rotation": 2.68
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 2
+      },
+      {
+        "gate": "rz",
+        "target": 0,
+        "rotation": -5.36
+      },
+      {
+        "gate": "rz",
+        "target": 1,
+        "rotation": -1.34
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "rotation": 1.34
+      },
+      {
+        "gate": "rx",
+        "target": 0,
+        "rotation": 5.02
+      },
+      {
+        "gate": "rx",
+        "target": 1,
+        "rotation": 5.02
+      },
+      {
+        "gate": "rx",
+        "target": 2,
+        "rotation": 5.02
+      }
+    ]
+  }
+}

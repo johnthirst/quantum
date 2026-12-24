@@ -1,0 +1,36 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Simon: constant oracle, no promise",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 6,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 2
+      },
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 2
+      }
+    ]
+  }
+}

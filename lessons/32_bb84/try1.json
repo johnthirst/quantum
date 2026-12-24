@@ -1,0 +1,22 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "BB84: mismatched bases",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 1,
+    "clbits": 1,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "measure",
+        "target": 0,
+        "clbit": 0
+      }
+    ]
+  }
+}

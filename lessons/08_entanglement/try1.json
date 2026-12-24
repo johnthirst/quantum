@@ -1,0 +1,21 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Entanglement try 1: swap control and target",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "cnot",
+        "target": 0,
+        "control": 1
+      }
+    ]
+  }
+}

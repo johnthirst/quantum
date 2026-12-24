@@ -1,0 +1,89 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Error correction: phase flip qubit 1 (undetected)",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 5,
+    "clbits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "ry",
+        "target": 0,
+        "rotation": 1.0
+      },
+      {
+        "gate": "cnot",
+        "target": 1,
+        "control": 0
+      },
+      {
+        "gate": "cnot",
+        "target": 2,
+        "control": 0
+      },
+      {
+        "gate": "z",
+        "target": 1
+      },
+      {
+        "gate": "cnot",
+        "target": 3,
+        "control": 0
+      },
+      {
+        "gate": "cnot",
+        "target": 3,
+        "control": 1
+      },
+      {
+        "gate": "cnot",
+        "target": 4,
+        "control": 1
+      },
+      {
+        "gate": "cnot",
+        "target": 4,
+        "control": 2
+      },
+      {
+        "gate": "measure",
+        "target": 3,
+        "clbit": 0
+      },
+      {
+        "gate": "measure",
+        "target": 4,
+        "clbit": 1
+      },
+      {
+        "gate": "x",
+        "target": 0,
+        "control": 3,
+        "condition": {
+          "clbit": 1,
+          "value": 0
+        }
+      },
+      {
+        "gate": "x",
+        "target": 1,
+        "control": 3,
+        "condition": {
+          "clbit": 1,
+          "value": 1
+        }
+      },
+      {
+        "gate": "x",
+        "target": 2,
+        "control": 4,
+        "condition": {
+          "clbit": 0,
+          "value": 0
+        }
+      }
+    ]
+  }
+}

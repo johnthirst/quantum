@@ -1,0 +1,17 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Rotations: ry by 1 radian",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 1,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "ry",
+        "target": 0,
+        "rotation": 1.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Hello qubit try 1: two qubits, do nothing",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": []
+  }
+}

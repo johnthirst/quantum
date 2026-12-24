@@ -1,0 +1,170 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Shor: factor 15 with a = 2",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 7,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 2
+      },
+      {
+        "gate": "x",
+        "target": 3
+      },
+      {
+        "gate": "cnot",
+        "target": 4,
+        "control": 3
+      },
+      {
+        "gate": "x",
+        "target": 3,
+        "controls": [
+          0,
+          4
+        ]
+      },
+      {
+        "gate": "cnot",
+        "target": 4,
+        "control": 3
+      },
+      {
+        "gate": "cnot",
+        "target": 5,
+        "control": 3
+      },
+      {
+        "gate": "x",
+        "target": 3,
+        "controls": [
+          0,
+          5
+        ]
+      },
+      {
+        "gate": "cnot",
+        "target": 5,
+        "control": 3
+      },
+      {
+        "gate": "cnot",
+        "target": 6,
+        "control": 3
+      },
+      {
+        "gate": "x",
+        "target": 3,
+        "controls": [
+          0,
+          6
+        ]
+      },
+      {
+        "gate": "cnot",
+        "target": 6,
+        "control": 3
+      },
+      {
+        "gate": "cnot",
+        "target": 5,
+        "control": 3
+      },
+      {
+        "gate": "x",
+        "target": 3,
+        "controls": [
+          1,
+          5
+        ]
+      },
+      {
+        "gate": "cnot",
+        "target": 5,
+        "control": 3
+      },
+      {
+        "gate": "cnot",
+        "target": 6,
+        "control": 4
+      },
+      {
+        "gate": "x",
+        "target": 4,
+        "controls": [
+          1,
+          6
+        ]
+      },
+      {
+        "gate": "cnot",
+        "target": 6,
+        "control": 4
+      },
+      {
+        "gate": "swap",
+        "targets": [
+          0,
+          2
+        ]
+      },
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "rz",
+        "target": 1,
+        "control": 0,
+        "rotation": -1.5707963267948966
+      },
+      {
+        "gate": "rz",
+        "target": 0,
+        "rotation": -0.7853981633974483
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "control": 0,
+        "rotation": -0.7853981633974483
+      },
+      {
+        "gate": "rz",
+        "target": 0,
+        "rotation": -0.39269908169872414
+      },
+      {
+        "gate": "rz",
+        "target": 2,
+        "control": 1,
+        "rotation": -1.5707963267948966
+      },
+      {
+        "gate": "rz",
+        "target": 1,
+        "rotation": -0.7853981633974483
+      },
+      {
+        "gate": "h",
+        "target": 2
+      }
+    ]
+  }
+}

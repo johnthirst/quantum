@@ -1,0 +1,28 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Phase kickback try 3: S instead of CZ",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "x",
+        "target": 1
+      },
+      {
+        "gate": "s",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 0
+      }
+    ]
+  }
+}

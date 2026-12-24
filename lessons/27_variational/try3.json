@@ -1,0 +1,22 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Variational try 3: theta = 1 + pi/2 (shift point)",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 2,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "ry",
+        "target": 0,
+        "rotation": 2.5707963267948966
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 1
+      }
+    ]
+  }
+}

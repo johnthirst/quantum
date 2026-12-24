@@ -1,0 +1,91 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Scale: 16-qubit GHZ",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 16,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 1
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 2
+      },
+      {
+        "gate": "cnot",
+        "control": 2,
+        "target": 3
+      },
+      {
+        "gate": "cnot",
+        "control": 3,
+        "target": 4
+      },
+      {
+        "gate": "cnot",
+        "control": 4,
+        "target": 5
+      },
+      {
+        "gate": "cnot",
+        "control": 5,
+        "target": 6
+      },
+      {
+        "gate": "cnot",
+        "control": 6,
+        "target": 7
+      },
+      {
+        "gate": "cnot",
+        "control": 7,
+        "target": 8
+      },
+      {
+        "gate": "cnot",
+        "control": 8,
+        "target": 9
+      },
+      {
+        "gate": "cnot",
+        "control": 9,
+        "target": 10
+      },
+      {
+        "gate": "cnot",
+        "control": 10,
+        "target": 11
+      },
+      {
+        "gate": "cnot",
+        "control": 11,
+        "target": 12
+      },
+      {
+        "gate": "cnot",
+        "control": 12,
+        "target": 13
+      },
+      {
+        "gate": "cnot",
+        "control": 13,
+        "target": 14
+      },
+      {
+        "gate": "cnot",
+        "control": 14,
+        "target": 15
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "type": "ionq.circuit.v1",
+  "name": "Simon: hidden period 101",
+  "shots": 1000,
+  "backend": "simulator",
+  "input": {
+    "qubits": 6,
+    "gateset": "qis",
+    "circuit": [
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 2
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 3
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 4
+      },
+      {
+        "gate": "cnot",
+        "control": 2,
+        "target": 4
+      },
+      {
+        "gate": "cnot",
+        "control": 0,
+        "target": 5
+      },
+      {
+        "gate": "cnot",
+        "control": 1,
+        "target": 5
+      },
+      {
+        "gate": "cnot",
+        "control": 2,
+        "target": 5
+      },
+      {
+        "gate": "h",
+        "target": 0
+      },
+      {
+        "gate": "h",
+        "target": 1
+      },
+      {
+        "gate": "h",
+        "target": 2
+      }
+    ]
+  }
+}
